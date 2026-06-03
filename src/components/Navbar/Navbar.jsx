@@ -12,9 +12,9 @@ const Navbar = () => {
             <h1>MovieManiac</h1>
 
             <div className='navbar_links'>
-                <DarkMode />
+                
                 <a href='#popular'>
-                    Popular{" "}
+                    Popular Movies{" "}
                     <img src={Fire} alt='fire emoji' className='navbar_emoji' />
                 </a>
                 <a href='#top_rated'>
@@ -29,6 +29,7 @@ const Navbar = () => {
                         className='navbar_emoji'
                     />
                 </a>
+                <DarkMode />
             </div>
         </nav>
     );
